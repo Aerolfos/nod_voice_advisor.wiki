@@ -12,7 +12,7 @@
 
 ## 
 
-**Q:** Where is the mod's files?
+**Q:** Where is the mod's local files after subscribing on Steam?
 
 **A:** From wherever you installed Steam, `Steam/steamapps/workshop/content/281990/1535597838`. 
 
