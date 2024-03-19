@@ -1,1 +1,1 @@
-- [Home](https://github.com/Aerolfos/nod_voice_advisor/wiki/)
+- [FAQ](https://github.com/Aerolfos/nod_voice_advisor/wiki/)
