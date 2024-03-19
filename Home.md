@@ -1,9 +1,14 @@
-[h2]Rejoice, children of Nod![/h2]
+# FAQ
 
-Updated to 3.1, and should work for all subsequent sub-versions of 3.1. Note the mod should still work just fine for lower versions down to 2.0 at least, but will raise a warning.
+**Q:** The launcher is saying the mod is incompatible with the current version?
 
-[u]If your launcher claims incompatibility, try resubscribing to the mod on the workshop first - mods do not always update properly.[/u]
+**A:** Try unsubscribing and resubscribing to the mod on the workshop - Steam mods do not always update properly.
 
-An EVA fit for the true believers. Features quotes from Command and Conquer 3: Kane’s Wrath, covering all voice advisor notifications.
+##
 
-(Almost) Guaranteeed to contain no traces of evil computer assisted biologically augmented lifeforms.
+**Q:** It's still saying the same thing.
+
+**A:** Try using it anyway. Advisor mods should work on most versions as the advisor format has been the same since 2.0 at least.
+
+## 
+
