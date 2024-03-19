@@ -1,4 +1,4 @@
-# FAQ
+# Frequently Asked Questions
 
 **Q:** The launcher is saying the mod is incompatible with the current version?
 
